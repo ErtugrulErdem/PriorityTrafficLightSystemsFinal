@@ -1,0 +1,24 @@
+# --- BİTİRME PROJESİ (TRAFİK SİMÜLASYONU) ---
+pygame
+scikit-fuzzy
+
+# --- VERİ BİLİMİ VE VERİ MANİPÜLASYONU ---
+numpy
+pandas
+scipy
+
+# --- VERİ GÖRSELLEŞTİRME ---
+matplotlib
+seaborn
+
+# --- MAKİNE ÖĞRENMESİ VE YAPAY ZEKA ---
+scikit-learn
+torch
+torchvision
+torchaudio
+ultralytics  # YOLO modellerini kullanmak için şart
+
+# --- GÖRÜNTÜ İŞLEME VE DİĞER ARAÇLAR ---
+opencv-python
+jupyter
+requests
